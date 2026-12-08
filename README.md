@@ -33,11 +33,3 @@ lab-aws-analitica-academica/
    ```bash
    docker run --rm -it -p 127.0.0.1:8000:8000 uide-analitica:lab
    ```
-
-3. **Ejecutar conectado a Amazon S3 (usando el Rol IAM de EC2 sin credenciales estáticas):**
-   ```bash
-   docker run --rm -it -p 127.0.0.1:8000:8000 \
-     -e S3_BUCKET_NAME="nombre-de-tu-bucket" \
-     -e S3_OBJECT_KEY="data/rendimiento_academico.csv" \
-     uide-analitica:lab
-   ```
